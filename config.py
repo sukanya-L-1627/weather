@@ -1,0 +1,1 @@
+OPENWEATHER_API_KEY = "b85fb2a1cc902466d206a4e5f1deddeb"
